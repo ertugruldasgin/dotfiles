@@ -1,0 +1,13 @@
+# chezmoi:modify-template
+{{- $current := fromToml .chezmoi.stdin | default dict -}}
+{{- $updated := deepCopy $current
+    | setValueAtPath "model" "gpt-6.3-astra"
+    | setValueAtPath "model_reasoning_effort" "high"
+    | setValueAtPath "sandbox_mode" "read-only"
+    | setValueAtPath "approval_policy" "on-request"
+    | setValueAtPath "desktop.conversationDetailMode" "STEPS_COMMANDS" -}}
+{{- if deepEqual $current $updated -}}
+{{- .chezmoi.stdin -}}
+{{- else -}}
+{{- $updated | toToml -}}
+{{- end -}}

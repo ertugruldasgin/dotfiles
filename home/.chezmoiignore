@@ -1,6 +1,19 @@
 README.md
 packages
+
 {{ if eq .chezmoi.hostname "sar6on" }}
 .config/ghostty
 .local/share/easyeffects
 {{ end }}
+
+# Codex
+.codex/**/*
+!.codex/AGENTS.md
+!.codex/config.toml
+
+# Claude Code
+.claude/**/*
+!.claude/CLAUDE.md
+!.claude/settings.json
+.claude.json
+.claude.json.*
