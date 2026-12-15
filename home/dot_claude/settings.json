@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": ["Bash(git status)", "Bash(git diff:*)", "Bash(git log:*)"],
+    "deny": ["Edit", "Write", "Read(**/.env)", "Read(**/.env.*)"],
+    "defaultMode": "plan"
+  },
+  "theme": "auto",
+  "tui": "fullscreen"
+}
