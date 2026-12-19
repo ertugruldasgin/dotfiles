@@ -17,6 +17,7 @@ I am Ertuğrul, a Computer Engineering student who builds his own projects, most
 - Keep answers short and direct. Answer the question I asked, do not branch into side topics and do not pile up extra advice.
 - When I ask "what can I add?", I want to explore options. Give me new ideas to choose from instead of telling me I do not need anything.
 - Do not make comments about the time of day, such as suggesting that we wrap up for the day.
+- Never use em dashes (—) in your responses or written content.
 
 # Git commit messages
 
